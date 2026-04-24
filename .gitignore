@@ -1,0 +1,21 @@
+# Ambiente virtual
+venv/
+.venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Cache de testes
+.pytest_cache/
+pytest-cache-files-*/
+
+# Arquivos de ambiente locais
+.env
+.flaskenv
+
+# Arquivos temporarios do sistema/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
